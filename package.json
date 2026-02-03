@@ -1,0 +1,24 @@
+{
+  "name": "nishtiman-bot",
+  "version": "2.0.0",
+  "description": "Nishtiman Practice Discord Bot",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["discord", "bot"],
+  "author": "Nishtiman",
+  "license": "ISC",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "pg": "^8.11.3",
+    "multer": "^1.4.5-lts.1",
+    "discord-html-transcripts": "^3.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
